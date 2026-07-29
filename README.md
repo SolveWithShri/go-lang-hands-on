@@ -53,4 +53,4 @@ func newCard() string {
 
 ### Function - 
 1. Return type
-2. If 2 files are part of same package - we can call function defined in 1 from other withot importing that file
+2. If 2 files are part of same package - we can call function defined in 1 from other withot importing that file.
