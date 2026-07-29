@@ -47,6 +47,6 @@ for index, card := range cards {
 
 
 ### For loop - 
-1. := - every time new variable will be initialised
+1. := - every time new variable will be initialised.
 
 
